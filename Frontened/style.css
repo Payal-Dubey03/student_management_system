@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    padding: 30px;
+    background: #f5e9e9;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+button {
+    background: rgb(232, 140, 65);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.student {
+    background: #f5e9e9;
+    padding: 12px;
+    margin: 10px 0;
+    display: inline;
+}
