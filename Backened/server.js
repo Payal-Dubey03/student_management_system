@@ -1,5 +1,6 @@
 const express = require('express');
 const cors = require('cors');
+require('dotenv').config({ path: require('path').resolve(__dirname, '../.env') });
 const db = require('./db');
 
 const app = express();
