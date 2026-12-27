@@ -1,4 +1,4 @@
-const API = 'http://localhost:4000/students';
+const API = 'https://student-management-system-6uti.onrender.com/students';
 
 // Get students from backend
 async function getStudents() {
